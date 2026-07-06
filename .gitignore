@@ -1,0 +1,47 @@
+# ========== Keil MDK / ARM ==========
+**/Objects/
+**/Listings/
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.crf
+*.d
+*.o
+*.hex
+*.axf
+*.htm
+*.dep
+*.i
+*.lst
+*.map
+build_output.txt
+build_rebuild*.txt
+build_out*.txt
+build_log.txt
+build_error.txt
+detailed_build.txt
+output.rasc
+rasc_stderr.out
+__crash_log*.txt
+
+# ========== ESP-IDF ==========
+esp32/build/
+esp32/main/build/
+esp32/sdkconfig
+esp32/sdkconfig.old
+esp32/managed_components/
+esp32/dependencies.lock
+esp32/.build_log/
+*.elf
+*.bin
+*.partitions.bin
+
+# ========== Visual Studio Code ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========== OS files ==========
+Thumbs.db
+.DS_Store
